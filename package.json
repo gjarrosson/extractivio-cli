@@ -1,0 +1,44 @@
+{
+  "name": "extractivio",
+  "version": "0.1.0",
+  "description": "Convert PDF bank and credit card statements to JSON or CSV from the command line with the Extractivio API, and print ready-to-paste MCP server configs.",
+  "type": "module",
+  "bin": {
+    "extractivio": "bin/extractivio.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "extractivio",
+    "bank-statement",
+    "pdf",
+    "csv",
+    "json",
+    "fintech",
+    "accounting",
+    "mcp",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Extractivio",
+  "homepage": "https://www.extractivio.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gjarrosson/extractivio-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gjarrosson/extractivio-cli/issues",
+    "email": "contact@extractivio.com"
+  }
+}
